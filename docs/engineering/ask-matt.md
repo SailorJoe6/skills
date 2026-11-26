@@ -22,9 +22,14 @@ The router names skills; it does not install them. Everything it points at has t
 
 The tracker-dependent routes (triage, `to-spec`, `to-tickets`, `implement`) assume [setup-matt-pocock-skills](https://aihero.dev/skills-setup-matt-pocock-skills) has already configured an issue tracker in the repo. The router recommends them even before that has happened.
 
-## Just-in-time grooming
+## Two agile routes: estimate known work or learn as you go
 
-If feedback from the next slice should change what you build after it, use [`next-task`](./next-task.md) rather than `to-tickets`. Start with a living product requirements issue. Groom and implement one verifiable child, which may take multiple Ralph passes. Show the result and incorporate feedback before grooming again. Use `to-tickets` when an up-front dependency graph is useful and the slices are already understood.
+Both routes deliver in small, verifiable slices. They differ in what you know before you start and which constraint you need to hold steady.
+
+- **Known scope: [`to-tickets`](./to-tickets.md).** When you know what you need, groom the agreed scope into tracer-bullet tickets and record real dependencies. Estimate the tickets to forecast the budget or schedule. If the estimate exceeds a limit, negotiate scope, time, or budget rather than treating the estimate as a promise.
+- **Scope still emerging: [`next-task`](./next-task.md).** When you need to see working software to know what users want, set a time or spending limit and groom one verifiable child of a living product requirements issue. Build it, show the result, and update the requirements before choosing the next child. Let scope evolve with what you learn.
+
+This is the “pick two” trade-off between scope, time, and cost. Neither route requires treating quality as optional, and neither is inherently more agile. `next-task` adds just-in-time delivery grooming alongside the batch route, not in place of it.
 
 ## Flows, not skills
 

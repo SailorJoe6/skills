@@ -18,6 +18,8 @@ You invoke this by typing `/to-tickets`. The [agent](https://www.aihero.dev/ai-c
 
 Tickets that `to-tickets` produced are agent-ready by construction. Don't run [triage](https://aihero.dev/skills-triage) over them. Triage is for work that arrived from someone else.
 
+When the scope is understood, grooming the tickets together gives you a basis for estimating the budget or schedule. You can still deliver in small slices and revise the graph as you learn. If you need user feedback to decide what belongs in the remaining scope, use [`next-task`](./next-task.md) to groom one slice at a time instead.
+
 ## Prerequisites
 
 `to-tickets` publishes into a tracker, so [setup-matt-pocock-skills](https://aihero.dev/skills-setup-matt-pocock-skills) must have configured one for this repo, along with the triage-label vocabulary. Either kind works: a real tracker like GitHub or Linear, or local markdown files under `.scratch/`, which work with no extra setup.

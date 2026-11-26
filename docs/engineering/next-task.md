@@ -9,7 +9,9 @@ You invoke this by typing `/next-task` with the exact parent reference. The [age
 | What you need | What to use |
 | --- | --- |
 | One next outcome, based on the current code and feedback | `/next-task` |
-| A batch of tickets with blocking relationships | [to-tickets](https://aihero.dev/skills-to-tickets) |
+| A known scope that you want to break down and estimate for budget or schedule | [`to-tickets`](./to-tickets.md) |
+
+Choose `next-task` when user feedback could change the remaining scope. Groom one child, build and show it, then update the living PRD and any optional high-level plan before choosing again. You can cap time or spend without promising the full scope up front. See [the two agile routes](./ask-matt.md#two-agile-routes-estimate-known-work-or-learn-as-you-go).
 
 ## Prerequisites
 
