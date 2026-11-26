@@ -1,0 +1,5 @@
+interface:
+  display_name: "Next Task"
+  short_description: "Groom or reuse one verifiable next child of a living PRD"
+policy:
+  allow_implicit_invocation: false

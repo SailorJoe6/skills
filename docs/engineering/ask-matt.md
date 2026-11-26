@@ -22,6 +22,10 @@ The router names skills; it does not install them. Everything it points at has t
 
 The tracker-dependent routes (triage, `to-spec`, `to-tickets`, `implement`) assume [setup-matt-pocock-skills](https://aihero.dev/skills-setup-matt-pocock-skills) has already configured an issue tracker in the repo. The router recommends them even before that has happened.
 
+## Just-in-time grooming
+
+If feedback from the next slice should change what you build after it, use [`next-task`](./next-task.md) rather than `to-tickets`. Start with a living product requirements issue. Groom and implement one verifiable child, which may take multiple Ralph passes. Show the result and incorporate feedback before grooming again. Use `to-tickets` when an up-front dependency graph is useful and the slices are already understood.
+
 ## Flows, not skills
 
 The skill's leading word is **flow**, a path *through* the skills rather than a single skill. When you name your situation, the router places you at a step on a flow. That is a different answer from "here is the skill that matches your keywords". There are five kinds of route, and the skill itself describes them in full:
